@@ -1,0 +1,5 @@
+Battlemage Spell Books give you infusion of the corresponding type, which triggers when you hit with a spell casting weapon, giving you stacking attack speed. They have two short range spells on top of this.
+
+Elemental Source books have various spells for many situations, whether it be single target, area of effect, or versatility.
+
+War tomes complement a melee playstyle for people who would rather not cast a bunch of spells all the time. They come with a defensive passive effect. 
