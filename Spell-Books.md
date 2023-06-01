@@ -1,4 +1,4 @@
-Battlemage Spell Books give you infusion of the corresponding type, which triggers when you hit with a spell casting weapon, giving you stacking attack speed. They have two short range spells on top of this.
+Battlemage Spell Books give you overdrive of the corresponding type, which triggers when you hit with a spell casting weapon, giving you stacking multiplicative attack speed. They have two short range spells on top of this.
 
 Elemental Source books have various spells for many situations, whether it be single target, area of effect, or versatility.
 
