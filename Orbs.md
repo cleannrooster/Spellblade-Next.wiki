@@ -1,0 +1,1 @@
+Orbs currently do nothing different from staves aside from looking fancy. In the future, they will get something that sets them apart. 
