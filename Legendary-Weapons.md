@@ -1,0 +1,7 @@
+Spirit Sword: This radiant blade can be summoned by those who have enough innate power (10+ fire spell power without holding anything). Holding this blade gives you an additive +100% fire spell power. This sword comes stocked with Burning Spirit, which ignites your soul to give you more fire spell power. This sword deals 100% of your fire spell power as a spell (scaling with spell modifiers) on hit.
+
+Pillar of the Monkey King: This weapon unlocks its true potential on the mightiest warrior. It has no damage bonus but incredible attack speed, meaning that its damage is entirely dependent on how much base damage your unarmed attacks do. Having high Strength effects or base damage through other means scales the DPS of this weapon incredibly. 
+
+Frostborn Gavel: This weapon functions as a spellblade with higher damage but lower attack speed, but its slam attack is incredibly useful when paired with the Magical Rebuke enchantment, which triggers spells when you block. Dual wielding it with a regular spellblade seems to yield good results too...
+
+Starforge: This primordial weapon harnesses all of your elemental power to deal immense damage. Your frost and fire attribute is added to your arcane attribute, allowing you to deal incredible arcane damage, or good fire or frost damage if you want. 
