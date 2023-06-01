@@ -1,0 +1,1 @@
+Spellblades and Claymores deal 50% of their damage as magic damage of their specific type. This damage is base damage scaled by % modifiers, and cannot be scaled by flat modifiers from gear. 
