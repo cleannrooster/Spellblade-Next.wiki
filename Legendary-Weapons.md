@@ -6,4 +6,4 @@ Frostborn Gavel: This weapon functions as a spellblade with higher damage but lo
 
 Starforge: This primordial weapon harnesses all of your elemental power to deal immense damage. Your frost and fire attribute is added to your arcane attribute, allowing you to deal incredible arcane damage, or good fire or frost damage if you want. 
 
-Primordial Dagger: The steel of this weapon can be infused with any two of the primordial elements, dealing spell damage equal to 75% of the corresponding spell attribute. You can also perform sneak attacks with this weapon, dealing more damage while behind the enemy. 
+Primordial Dagger: The steel of this weapon can be infused with any two of the primordial elements, dealing spell damage equal to 75% of the corresponding spell attribute. You can also perform sneak attacks with this weapon - the on-hit spell portion of the attack always critically strikes from behind the enemy. 
