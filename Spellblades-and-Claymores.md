@@ -1,3 +1,3 @@
-Spellblades and Claymores deal 50% of their damage as magic damage of their specific type. This damage is base damage scaled by % modifiers, and cannot be scaled by flat modifiers from gear. This damage is scaled off of the damage of the sword, meaning that melee modifiers have effect while spell modifiers only scale the damage proportion. 
+Spellblades and Claymores deal 50% of their damage as magic damage of their specific type. This damage is base damage scaled by % modifiers, and cannot be scaled by flat modifiers from any source. This damage is scaled off of the damage of the sword, meaning that melee modifiers have effect while spell modifiers only scale the damage proportion. 
 
 Spellblades come stocked with Flourish, while Claymores come stocked with a Whirlwind attack. Both stack infusion of their type on hit, making spells do more damage with every hit, up to a maximum proportional to the player's total attack damage. 
