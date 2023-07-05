@@ -2,4 +2,4 @@ Battlemage Spell Books give you overdrive of the corresponding type, which trigg
 
 Elemental Source books have various spells for many situations, whether it be single target, area of effect, or versatility.
 
-War tomes complement a melee playstyle for people who would rather not cast a bunch of spells all the time. They come with a defensive passive effect. 
+War tomes complement a melee playstyle for people who would rather not cast a bunch of spells all the time. They come with a defensive passive effect and a melee technique. 
