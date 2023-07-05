@@ -1,1 +1,1 @@
-Orbs currently do nothing different from staves aside from looking fancy. In the future, they will get something that sets them apart. 
+Orbs have an innate +50% to spell haste, while allowing you to cast spells without movement speed penalties. 
