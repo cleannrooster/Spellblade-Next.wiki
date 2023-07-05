@@ -1,3 +1,3 @@
 Archmagus is summoned by summoning Magus normally, but in the Glass Ocean dimension. 
 
-Archmagus retains his signature Primordial Barrier, but has a few extra tricks up his sleeve. He has more health and deals more damage. After being reduced to half health, he will become invulnerable while he summons waves of Hexblade Reavers to attack you. After this, he will enter a frenzy, cycling through elements twice as fast while sometimes summoning lightning on his location.
+Archmagus retains his signature Primordial Barrier, but has a few extra tricks up his sleeve. He has more health and deals more damage. After being reduced to half health, he will become invulnerable while he summons waves of Hexblade Reavers to attack you. After this, he will enter a frenzy, cycling through elements twice as fast while behaving and attacking erratically. 
