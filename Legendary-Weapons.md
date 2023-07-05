@@ -4,6 +4,6 @@ Pillar of the Monkey King: This weapon unlocks its highest potential when wielde
 
 Frostborn Gavel: This weapon functions as a spellblade with higher damage but lower attack speed, but its slam attack is incredibly useful when paired with the Magical Rebuke enchantment, which triggers spells when you block. Dual wielding it with a regular spellblade seems to yield good results too...
 
-Starforge: This primordial weapon harnesses all of your elemental power to deal immense damage. Your frost and fire attribute is added to your arcane attribute, allowing you to deal incredible arcane damage, or good fire or frost damage if you want. 
+Starforge: Smithed from Null and Void, this primordial weapon harnesses all of your elemental power to deal immense damage. Half of your frost and fire attribute is added to your arcane attribute, allowing you to deal incredible arcane damage, or good fire or frost damage if you want. 
 
 Primordial Dagger: The steel of this weapon can be infused with any two of the primordial elements, dealing spell damage equal to 75% of the corresponding spell attribute. You can also perform sneak attacks with this weapon--the on-hit spell portion of the attack always critically strikes from behind the enemy. 
