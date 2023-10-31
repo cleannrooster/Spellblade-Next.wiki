@@ -4,4 +4,6 @@ The Hexblade event starts with a scout being sent your way, who offers you a way
 
 Hexblade Reavers have a chance to drop their Spellblades, and have a much smaller chance to drop Prismatic Effigies and Missives from Magus. 
 
+**In 1.20.1, you can simply craft Hexblade Offerings which can be used in order to summon a troupe of Hexblade Magisters. They will be friendly to you until the moment you decide to kill one of them.**
+
 The Prismatic Effigy summons Magus, but it might be wise to read the Missive first...
