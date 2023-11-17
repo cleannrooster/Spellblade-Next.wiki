@@ -1,3 +1,4 @@
+(1.19.2 ONLY)
 Archmagus is summoned by summoning Magus normally, but in the Glass Ocean dimension. 
 
 Archmagus retains his signature Primordial Barrier, but has a few extra tricks up his sleeve. He has more health and deals more damage. In his Arcane phase, he will have three clones of himself surrounding you. In his Frost phase, he will be invisible--however, watch for his reflection in the water. After being reduced to half health, he will become invulnerable while he summons waves of Hexblade Reavers to attack you. After this, he will enter a frenzy, cycling through elements twice as fast while behaving and attacking erratically. 
