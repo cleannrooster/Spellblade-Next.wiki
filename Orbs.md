@@ -1,1 +1,1 @@
-Orbs have an innate +50% to spell haste, while allowing you to cast spells without movement speed penalties. 
+Orbs have an innate +50% to spell haste (25% in 1.20.1), while allowing you to cast spells without movement speed penalties. 
