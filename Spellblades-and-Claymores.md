@@ -6,5 +6,5 @@ Spellblades and Claymores deal 50% of their damage as magic damage of their spec
 
 In 1.20.1, Spellblades and Claymores do no extra damage as magic damage with basic attacks, but do more damage proportionally with their skills. There are also tier 2 spellblades that have more devastating, but not as versatile skills. 
 
-Spellblades come stocked with Flourish, while Claymores come stocked with a Whirlwind attack. Both stack infusion of their type on hit, making spells do more damage with every hit, up to a maximum proportional to the player's total attack damage. 
+Spellblades come stocked with Flourish, while Claymores come stocked with a Whirlwind attack. 
 
