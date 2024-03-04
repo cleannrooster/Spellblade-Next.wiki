@@ -8,4 +8,11 @@
 
 (1.20.1) Starforge: Drops from Magus. Triggers elemental novas on hit, with a 1 second cooldown. Comes with 3 tier 3 techniques. 
 
+
+(1.20.1) Voidforge: Crafted from Starforge. Triggers elemental novas on hit, can support Spell Books, has gained as stats.
+
 (1.19.2) Primordial Dagger: The steel of this weapon can be infused with any two of the primordial elements, dealing spell damage equal to 75% of the corresponding spell attribute. You can also perform sneak attacks with this weapon--the on-hit spell portion of the attack always critically strikes from behind the enemy. 
+
+(1.20.1) Ashes of the Stars: Has three randomized gained as attack damage stats.
+
+(1.20.1) Crystallised Omniscience: Has three randomized gained as magic damage stats.
