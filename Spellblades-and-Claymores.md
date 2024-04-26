@@ -4,7 +4,4 @@ Spellblades and Claymores deal 50% of their damage as magic damage of their spec
 
 1.20.1
 
-In 1.20.1, Spellblades and Claymores do no extra damage as magic damage with basic attacks, but do more damage proportionally with their skills. There are also tier 2 spellblades that have more devastating, but not as versatile skills. 
-
-Spellblades come stocked with Flourish, while Claymores come stocked with a Whirlwind attack. 
-
+Spellblades and Claymores have a passive ability that give you 1 strength for every 4 spell power you have upon casting a spell, for a duration equal to the spell's cooldown. T1 Basic Spellblades come with the close range Flourish spell, while T2 Specialized Spellblades come with more advanced and powerful spells. Claymores give you a mobility focused spin attack of their respective element.
